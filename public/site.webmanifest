@@ -1,0 +1,59 @@
+{
+  "name": "ArofaHajj Sertifikasi",
+  "short_name": "ArofaHajj Cert",
+  "description": "Platform sertifikasi digital ArofaHajj — penerbitan, verifikasi, dan validasi resmi dengan standar premium.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#b89b4f",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/assets/logo/arofahajj-sertifikasi-gold.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/logo/arofahajj-sertifikasi-gold.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/assets/screenshots/sertifikasi-home.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "label": "Halaman Utama ArofaHajj Sertifikasi"
+    },
+    {
+      "src": "/assets/screenshots/sertifikasi-dashboard.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "label": "Dashboard Sertifikasi Digital"
+    }
+  ],
+  "categories": ["productivity", "business", "education", "technology"],
+  "dir": "ltr",
+  "related_applications": []
+}
